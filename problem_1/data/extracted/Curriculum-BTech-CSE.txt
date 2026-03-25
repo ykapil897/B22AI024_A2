@@ -1,0 +1,640 @@
+Indian Institute of Technology Jodhpur
+2nd year B.Tech Computer Science &
+Engineering
+Curriculum Structure
+August 2020
+2nd year B.Tech Computer Science & Engineering
+Curriculum Structure
+1. Introduction
+Traditional curriculum in Computer Science and Engineering (CSE) has focused on two major areas, i.e., theory
+and systems (database, computer hardware, and operating systems). With the advent of the era of Edge
+Computing, Cloud Computing, Security, AI and Big Data, the discipline is being transformed by the
+incorporation of new emerging technologies. The discipline is becoming instrumental in solving major real-world
+problems faced by modern society such as healthcare, security, sustainability, and socio-economic challenges.
+There is a need to revamp the B.Tech program in CSE so as to prepare students to tackle problems which are
+fundamentally multidisciplinary in nature. This would improve IIT Jodhpur’s participation and contribution
+towards providing solutions for global challenges. IIT Jodhpur can become a leading source of technology
+solutions for self-reliant India.
+2. Objectives of the Program
+The objective of the B.Tech. program in Computer Science and Engineering (CSE) at IIT Jodhpur is to equip
+students to undertake careers involving challenges of working on real-world problems, while innovating with
+their core competency in computer science. The curriculum gives due importance to the foundational aspects of
+computer science, as well as develops in students the necessary engineering skills for addressing emerging
+technological challenges. The program offers flexibility in choosing elective courses for widening the
+understanding of emerging concepts and processes in different domains. Students can opt for specializations
+which provide a coherent and increasingly sophisticated understanding so as to enable them to pursue preferred
+career opportunities. The program will produce a well prepared and well-motivated workforce to undertake
+careers in research and industry involving innovation, knowledge creation, engineering, and entrepreneurship.
+3. Expected Graduate Attributes
+After completing this program, a student will be able to develop an ability to:
+1. Apply appropriate knowledge in Computer Science and Engineering to identify, formulate, analyze, and solve
+complex engineering problems in order to reach substantive conclusions.
+2. Self-learn and engage in use of advanced computing tools.
+3. Develop sustainable computing solutions in broader economic, societal and environmental contexts.
+4. Think critically, creatively and analytically as a computer scientist, whilst being able to work effectively,
+independently and collaboratively as part of a team in research, technology development and entrepreneurial
+ventures.
+5. Apply evolving ethics and privacy laws across various domains and territories.
+6. Effectively communicate engineering concepts and ideas to peers in written or oral forms.
+7. Be motivated to engage in independent and life-long learning in the broadest context of evolving technological
+challenges.
+4. Learning Outcomes
+The student will have the ability to:
+1. Abstract out computational models based on mathematical rigor.
+2. Critically analyse and appreciate emerging and applied fields of computer science owing to deeper
+understanding and strong foundations in theoretical computer science.
+3. Develop robust, secure, and efficient software systems that would involve software engineering, data
+structures, and algorithm design paradigms.
+4. Apply different concepts including digital design, computer architecture, operating systems, databases,
+networking, and applications for building solutions for real-world problems.
+5. Design and implement smart, intelligent, and user friendly interfaces for computer applications.
+6. Analyse, design, develop and deploy computer based systems in collaboration with domain experts for
+meeting societal needs in areas such as healthcare, safety, environment, law enforcement, transportation, etc.,
+by exploiting tools and techniques of Big data, AI and project management.
+7. Become proficient in some of the specialized areas such as Computer Vision, Augmented Reality, Internet of
+Things, Natural Language Understanding, and Intelligent Communication.
+1
+8. Communicate effectively by comprehending, documenting, making effective presentations and exchanging
+clear instructions.
+5. New Skill Sets Targeted
+1. Designing user-centric human-machine interfaces
+2. Designing end-to-end socio-digital reality systems
+3. Developing sustainable computing solutions
+4. Building secure, intelligent, and trustable systems
+5. Designing and synthesizing digital systems for solving industrial problems
+6. Topic Clouds and Mapping of Topic Clouds with Proposed Courses
+Table 1. Topics and Mapping of Topic with Courses
+Area Topics Category Course (IE/IS/
+(Core/ PC/PE)
+Techniques
+Technology/
+Systems)
+Theory Computing Paradigms, Syntax, Semantics Specification, Core Principles of
+and Attribute Grammar, Imperative Programming, Procedures, Programming
+Algorithms Modules, Object-oriented Programming, Abstraction, Languages
+Encapsulation, Reuse, Functional Programming, Polymorphic (PC)
+Data Types, Recursion, Lambda Calculus, Logic Programming,
+Horn Clauses, Backtracking, Concurrent Programming,
+Synchronization, Multithreads
+Abstract Data Types, Linear Data Structures, Non Linear Data Core Data
+Structures, Stack, Queue, Link List, Heap, Sorting, Hashing, Structures and
+Algorithm Analysis, Graph, Tree Algorithms
+(PC)
+Complexity Analysis, Divide-and-conquer, Greedy Core Design and
+Algorithms, Dynamic Programming, Linear Programming, Analysis of
+Universal Hashing, Approximation Algorithms, Randomized Algorithms
+Algorithms (PC)
+Discrete Structures, Logics, Set, Graph and Trees, Deterministic Core Maths for
+Finite Automata, Non-deterministic Finite Automata, Computing
+PushDown Automata, Context Free Grammar, Turing (PC)
+Machine, Lexical and Syntax Analysis, Parsing
+Computability, Decision Trees and Communication Core Theory of
+Complexity, Time Complexity, Space Complexity, Complexity Computation
+of Counting and Randomization (PE)
+Graph algorithms, Directed and Undirected graph, Planar Core Graph
+graph, Graph coloring, Hamiltonion and Eulorian graph, Theoretic
+Bipartite graphs, Trees. Algorithms
+(PC Bouquet)
+NP-Hard problems, Bounded Search Tree, Iterative Core Parameterized
+Compression, Randomized Methods, Kernelization, Sunflower Complexity
+Lemma, Crown Decomposition, Expansion Lemma, (PC Bouquet)
+Intractability
+2
+Persistence DS, Retroactive DS, Geometric DS, DS for Moving Core and Advanced
+Data, Dynamic Optimality, Cache-oblivious DS, van Emde Techniques Data
+Boas, Sketching, String DS, Low Memory DS, Dynamic Graphs Structures (PE)
+Euclidean TSP, Metric TSP, FPTAS, PTAS, Primal-Dual Techniques Approximatio
+Schema, Dual Fitting, Embeddings, Sparsest Cut, Random n Algorithms
+Hyperplanes, Hashing, Makespan (PE)
+Randomized Complexity Classes, Probabilistic Analysis, Techniques Randomized
+Markov Chain, Random Walk, Randomized Graph Algorithms
+Algorithms, Randomized Sorting and Searching, Markov, (PE)
+Chebyshev, Chernoff
+Computational Model and Complexity Classes, NP, NP Core Complexity
+Completeness, Complexity Issues in Cryptography, Lower Theory (PE)
+Bounds, Algebraic Computational Model, Levin’s Theory,
+Hardness Amplification, Logic in complexity theory, Circuit
+Lower Bounds
+Complex Numbers, Complex Vector Spaces, Quantum Core Quantum
+Algorithms, Quantum Programming Languages, Quantum Computing
+Cryptography, Quantum Information Theory, Deutsch’s (PE)
+Algorithm, Simon’s Periodicity Algorithm, Grover’s Search
+Algorithm, The Deutsch–Jozsa Algorithm, Shor’s Factoring
+Algorithm, Quantum Assembly Programming, Quantum Key
+Exchange, Quantum Teleportation, von Neumann Entropy
+Streaming Algorithms, Stream mining using Clustering, Core and Stream
+Massive Data Clustering, Data Stream Classification, Technique Analytics (PE)
+Distributed Mining of Streaming Data, Change Diagnosis,
+Forecasting on Stream, Dimensionality Reduction for
+Streaming data.
+Hardware Introduction to HDL, Design flow, Number representation, Core Digital Design
+Arithmetic circuits, Design and Analysis of Synchronous (PC)
+circuits, Design of Finite State Machines, CMOS Technology,
+Programmable Logic Devices, CAD
+CPU, Memory, Processor, Instruction set Architecture, I/O, Core Computer
+ALU, Bus Architecture, Cache management, Performance Architecture
+(PC)
+Embedded system design, Architectures of embedded Systems Embedded
+processors, Hardware-Software Co-design, ARM Cortex M3, Systems (PC
+Programming for Embedded Systems, Real time OS, Bouquet)
+Distributed Embedded Architectures, Real time scheduling
+algorithms, Multi-rate systems
+VLSI design flow, hardware modelling principles, hardware Technique High-level
+description, Behavioural synthesis, logic optimization and Synthesis (PE)
+synthesis, Chip architectures, standard cells and FPGA,
+Synthesis tools, layout synthesis
+3
+Systems Processes Management, Process Coordination, Deadlock, Core Operating
+Memory Management, Storage Management, Protection and Systems (PC)
+Security
+Database Architectures, Data Granularity, ER Model, EER Core Database
+Model, Relational Model, Relational Algebra, Relational Systems (PC)
+Calculus, SQL, Schema, Query, Data Definition, Data
+Manipulation, Data Retrieval, Views, Normalization,
+Functional Dependency, Transactions, Schedules, ACID
+Properties, Concurrency Control, Recoverability,
+Serializability, Deadlock Prevention, Locking Protocols,
+Timestamp Protocols, Deadlock Detection, Recovery Protocols,
+Query Optimization, Hashing, Indexing
+Software Development Life Cycle, Software Engineering Core Software
+Process Model, Software Design, UML, Design Pattern, Project Engineering
+Management, Cost Analysis, UI Design, Service Oriented (PC)
+Architecture, Software Quality, Risk Analysis, Agile
+Methodologies, Software Architecture
+Software Testing, Quality Engineering, Testing Process, Techniques Software
+Automatic Testing, Unit Testing, Defect Prevention, Process Testing and
+Improvement, Quantifiable Quality Improvement, Quality Quality
+Model and Measurements, Defect Classification, Reliability Assurance (PE)
+Engineering
+Distributed Systems, Centralized Systems, Data Transparency, Systems Distributed
+Data Fragmentation, Data Allocation, Security, Semantic Database
+Integrity, Query Decomposition, Query Localization, Query Systems (PE)
+Ordering, Query Optimization, Transaction Management,
+Concurrency Control, Deadlock Management, Reliability,
+Recovery Protocols
+Fog Computing, Internet of Things and Analytics, Edge Systems Edge and Fog
+Computing, Distributed computing and system design, Computing
+architecture, contemporary cloud framework, distributed data (PE)
+& processing management, middleware design issues and
+challenges, Edge & Fog for AI-driven applications
+Concurrency, events & ordering, distributed file systems, Systems Distributed
+distributed disk management, fault tolerance, microkernel, Systems (PE)
+operating system kernel
+Understanding Software & Evolution, Software Maintenance, Systems Software
+Software Reuse, Reverse engineering levels & techniques Maintenance
+(PE)
+Network Cyber Security Vulnerabilities and Cyber Security Safeguards, Core Cyber Security
+and Securing Web Application, Services and Servers, Intrusion (PC)
+Security Detection and Prevention, Firewalls, Cyberspace and the Law,
+Cyber Forensics
+OSI reference model, Packet switching techniques, Core Computer
+Performance metrics, Socket programming, Email, FTP, Telnet, Networks (PC)
+SSH, DNS, TCP, UDP, Transmission, Flow and Congestion
+Control, Tunneling, Internet Protocol and its operation,
+Routing algorithms, ICMP, ARP, RARP, DHCP, IPv6, RIP,
+4
+OSPF, Advanced Internetworking, Multicast routing, framing,
+medium access mechanism, Public key and private key
+cryptography, Firewalls, SDN Overview.
+Overview about MANETs, VANETs, WSNs and WMNs, Systems Introduction to
+Modulation techniques at PHY layer, Fading mitigation Wireless Ad
+techniques, MAC protocols for MANETs, Error correcting hoc Network
+codes, distributed wireless routing algorithms, transport level (PE)
+mobility management, 5G overview, LPWAN, Bluetooth
+Digital Trust, Digital Asset, Digital Transactions, Distributed Technology Introduction to
+Ledger Technology, Digital Signature, Cryptocurrency, Blockchain
+Bitcoin, Hyperledger, Ethereum Interaction, Blockchain-as-a- (PE)
+service, Blockchain Use Cases, Blockchain Security
+Cooperative Vehicular Safety Applications, Vehicular Systems Vehicular Ad-
+Mobility Modeling, Physical Layer Considerations for Hoc Networks
+Vehicular Communications, MAC Layer of Vehicular (PE)
+Communication Networks, VANET Routing protocols,
+Emerging VANET Applications, Standards and Regulations
+Overview of wireless systems, Multiplexing, Link adaptation, Technology Mobile and
+Multihop routing protocols, Mobility and Handoff Pervasive
+management, Cellular Technologies, Overview of LTE and 5G Computing
+Cellular Networks, 5G Architecture, RAN and dynamic (PE)
+CRAN, Mobility management and Network slicing in 5G,
+Pervasive computing, Context aware sensor networks,
+Localization, Android architecture and Overview, Body area
+networks
+4G LTE networks, From 4G to 5G, 5G overview, core, Technology 5G Mobile
+signalling, 5G mobile edge and fog computing, application, 5G Networks (PE)
+vs mm-wave WiFi, India’s 5G policy and vision, 6G vision,
+paper discussions
+Networking basics, switching architecture, SDN architectures, Core Software
+OpenFlow, Network function virtualization, Emerging SDN Defined
+models, Data center networking Networks (PE)
+Basic symmetric-key encryption, Message integrity, Public key Core Cryptography
+cryptography, Digital signatures ,Protocols and Network
+security (PE)
+Bayes Decision Theory, Regression, Bias variance, Maximum Core and Pattern
+Applicatio Likelihood Estimation, Bayesian Parameter Estimation, Technique Recognition
+ns Decision Tree, Random Forest, Artificial Neural Network, and Machine
+Clustering, k-means, SVM, Feature Selection, Dimensionality Learning (PC)
+Reduction
+Uninformed Search Strategies, Informed Search Strategies, Technique Artificial
+Local Search Algorithms, Hill Climbing, Constraint Intelligence
+Satisfaction Problems, Backtracking, Adversarial Search, Min- (PE)
+Max algorithms, Propositional Logic, Reasoning Patterns,
+First-order logic, Syntax, Semantics, Q-value, Policy,
+5
+Search Engine Architecture, Retrieval Models, Performance Techniques Information
+Evaluation, Text Categorization, Text Clustering, Web Retrieval (PE)
+Information Retrieval, Structured Document Retrieval
+Visual World, Geometry, Lights and Optics, Tracking, Technique Introduction to
+Motion, Depth, Devices and tools AR and VR
+(PE)
+Geometric primitives, Clipping, Viewing, Rendering, Technique Computer
+Animation, Shading, Coloring, OpenGL Graphics (PE)
+Eye and early vision, Reasoning systems, Late vision, visual Technique Principles of
+attention, Cognitive architectures, Knowledge representation Biological
+and learning, Neural networks for vision, Applications in Vision and
+vision tasks Applications
+(PE)
+Image formation and transformations, Camera calibration, Technique Computer
+Image restoration, Spatial and Wavelet-based processing, Vision (PE)
+Epipolar Geometry, SfM, Optical flow, Key-point detection,
+Feature description and matching, Deep learning for vision,
+Applications
+Data storage methods, data access methods, analysis, Technique Data
+representation, visualization, visual storytelling, Dashboard, Visualization
+Infographics (PE)
+Neural Networks, Gradient Descent, Optimization, Technique Deep Learning
+Regularization, Autoencoder, Convolutional Neural Network, (PE)
+Recurrent Neural Network, LSTM, Deep Generative Models,
+Generative Adversarial Network (GAN), Deep Belief Network,
+Deep Convolutional GAN, Variational Autoencoder,
+Representation Learning, Unsupervised Pre-training, Transfer
+Learning, Distributed Representation, Domain Adaptation,
+Neural Language Model, Adversarial Learning
+Kernel Machines, Variants of Support Vector Machines, PAC Core and Advanced
+Theory, Boosting, Graphical Models, Structural Predictions, Technique Machine
+Deep Reinforcement Learning, Space Coding Learning (PE)
+Decision-making, Utility Theory, Utility Functions, Decision Core Advanced
+Networks, Sequential Decision Problems, Partially Observable Artificial
+MDP, Game Theory, Reinforcement Learning, Generalization, Intelligence
+Policy Search, Hidden Markov Model, Kalman Filter, (PE)
+Knowledge Representation, Ontological Engineering,
+Situation Calculus, Semantic Networks, Description Logic,
+Planning graphs, Partial-order Planning, Conditional
+Planning, Continuous Planning, Multi-agent Planning,
+Hierarchical Task Network Planning, Non-deterministic
+Domains
+Neuromorphic Engineering, Neuroanatomy of human brain, Technique Neuromorphic
+Neuron models, Plasticity rules, Learning rules, Spiking Design and
+Neural Networks (SNN), Nanodevices for Neuron Computing
+Implementation, Synaptic emulation, Electronic synapses, (PE)
+Digital/Analog neuromorphic VLSI, Hardware
+implementation of synaptic circuits, Synaptic programming
+6
+Accuracy-explainability tradeoff, Interpretability problem, Technique Dependable
+Predictability, Transparency, Traceability, Causality, Artificial
+Reasoning, Attention and Saliency, Interpretable AI, Prediction Intelligence
+Consistency, Adversarial Robustness, Trustworthy AI, (PE)
+Integrity, Reproducibility, Accountability, Bias-free AI, Ethics
+in AI
+Fuzzy Computing, Fuzzy Systems, Neural Computing, Genetic Technique Soft
+Algorithms, Rough Sets, Knowledge Representations, Computing
+Fuzzification, Defuzzification, Swarm Intelligence, Hybrid Techniques
+Models, Neuro-fuzzy systems, Rough-neural computing (PE)
+Biological Signals, Biomedical Imaging Modalities, ECG, NMR Technique Bio-image
+spectroscopy, electron microscopy, MRI, and X-Ray Images, Computing
+Visualization, Reconstruction, Restoration, Clustering, Graph (PE)
+Partitioning, Deep Learning for Bio-image
+Biometric Devices, Biometric System Design, Biometric Data Technique Advanced
+Analysis, Face Recognition, Fingerprint Matching, Signature Biometrics
+Authentication, Biometric (PE)
+Computational complexity of AI models, Prediction accuracy, Systems and Resource-
+Numeric accuracy, Precision, Memory footprints, Edge AI, Technique Constrained
+Memory Optimization of Models, Hardware accelerators for Artificial
+Edge AI, Vision Processing Unit, Streaming Hybrid Intelligence
+Architecture Vector Engine, Open Neural Network Exchange (PE)
+Word representation, NLP tasks, Seq2Seq model, Question Technique Natural
+Answering, Sentiment Analysis, Dialogue system, Machine Language
+Translation, natural language generation Interpretability, Understanding
+Knowledge Graphs. (PE)
+Spoken language technology, dialog and conversational Techniques Speech
+systems, automatic speech recognition, speech synthesis, affect Understanding
+detection, dialogue management. (PE)
+Graphs, Network Models, Network Data Generation, Technique Social
+Structural Properties, Link Prediction, Community Detection, Networks (PE)
+Information Cascade, Small World Phenomenon, Homophily,
+Structural Balance, Components, Network Evolution, Multi-
+layer network
+7
+7. Course Categories, Credit Distribution and Credit Structure of B.Tech. Programmes
+Table 2. Proposed Course Categories and credit distribution in the proposed B.Tech. Programmes
+S.N Course Type Course Category Regular B.Tech. Double
+. B.Tech.
+Credit Total Credit Total
+1 Institute Core (I) Engineering (IE) 34 69 34 59
+Science (IS) 16 16
+Humanities (IH) 12 9
+2 Programme Linked Science (LS) 7 0
+(L)
+3 Programme Core (P) Programme Compulsory (PC) 51 71 51 71
+Programme Electives (PE) 17 17
+B.Tech. Project (PP) 3 3
+4 Open (O) Open Electives (OE) 10 10 0 0
+5 Engineering Science Engineering Science Core (EC) 0 0 22 22
+(E)
+Engineering Science Elective (EE) 0 0 8 8
+Total Graded 150 160
+6 Non-Graded (N) Humanities (NH) 6 15 6 15
+Engineering (NE) 3 3
+Design/Practical Experience (ND) 6 6
+Total Graded + Non-Graded 165 175
+8
+8. Credit Structure of B.Tech. Programmes
+Table 3. Credit Structure for B.Tech. Programmes (Up 6000 Level)
+Type L-T-P Distribution of contact and beyond contact Total Credits
+hours (TC=TH/3)
+Contact Hours Beyond Contact Total Hours
+(CH) Hours (BCH) (TH)
+1 hour of Lecture 1-0-0 1 hr 2 hr 3 hr 1
+1 hour of Tutorial 0-1-0 1 hr 2 hr 3hr 1
+1 hour of Lab/Project 0-0-1 1 hr 0.5 hr 1.5 hr 0.5
+#Contact hour for a project refers to the involvement of students in the laboratory, discussion, etc.
+9
+9. List of Programme Compulsory Courses
+Table 4. Programme Compulsory Courses
+Sr. No Course Name LTP Contact Hours Credit
+1 Data Structure and Algorithms 3-0-2 5 4
+2 Maths for Computing 3-1-0 4 4
+3 Digital Design 2-0-2 4 3
+4 Human-Machine Interaction 0-0-4 4 2
+5 Software Engineering 3-0-2 5 4
+6 Operating Systems 3-0-2 5 4
+7 Design and Analysis of Algorithms 3-1-0 4 4
+8 Computer Architecture 3-0-0 3 3
+9 Database Systems 3-0-2 5 4
+10 Cyber Security 3-0-2 5 4
+11 Computer Networks 3-0-3 5 4.5
+12 Digital Systems LAB 0-0-3 3 1.5
+13 Principles of Programming Languages 3-0-0 3 3
+14a Randomized Algorithms (B1) 3-0-0 3 3
+14b Approximation Algorithms (B1) 3-0-0 3 3
+14c Distributed Algorithms (B1) 3-0-0 3 3
+14d Optimization (B1) 3-0-2 5 4
+15a VLSI Design (B2) 3-0-0 3 3
+15b High-Level Synthesis (B2) 3-0-0 3 3
+15c Embedded Systems (B2) 3-0-0 3 3
+Total 51/52
+10
+10. Area-wise Programme Elective Courses
+Table 5. Stream-wise Programme Electives Courses
+S. No. Stream Courses L-T-P
+1 Theory and 1. Randomized Algorithms (700) 3-0-0
+Algorithms 2. Approximation Algorithms (700)
+3. Complexity Theory (400)
+4. Advanced Data Structures (400)
+5. Quantum Computing (400)
+6. Graph-theoretic Algorithms (700)
+7. Parameterized Complexity (700)
+8. Optimization (Math) (400)
+2 Hardware 1. High-level Synthesis (EE/CS)(700) 3-0-0
+2. Embedded Systems (EE)
+3. VLSI Design (EE)
+4. Hardware Software Co-Design (CS) (700)
+3 Systems 1. Software Testing and Quality Assurance (700) 3-0-0
+2. Distributed Database Systems (700)
+3. Distributed Systems (2-0-0) (400)
+4. Mobile and Pervasive Computing (700)
+5. Virtualization and Cloud Computing (700)
+6. Compiler Design (700)
+7. Software Maintenance (400) 2-0-2
+4 Network and 1. Introduction to Wireless Ad hoc Network (700) 3-0-0
+Security 2. 5G Mobile Networks(CS)(700)
+3. Software Defined Networks (CS)(700) 2-0-0
+4. Intelligent Radio Networks (EE) (700)
+3-0-2
+5. Data Communication Networks (EE) (300)
+6. Cryptography and Network Security (CS/EE) (400)
+7. Introduction to Blockchain (700)
+5 AI-ML 1. Deep Learning (400) 3-0-0
+2. Artificial Intelligence (400)
+3. Advanced Machine Learning
+4. Dependable Artificial Intelligence (400)
+5. Information Retrieval (700)
+6. Autonomous Systems (IDRP) (400)
+7. Ethics, Policy, Law and Regulation in AI (700)
+8. Planning and Decision making for Robots
+(IDRP)(700)
+6 Speech,Text, 1. Natural Language Understanding (700) 3-0-0
+and Vision 2. Digital Image Processing (400)
+3. Computer Vision (400)
+4. Computer Graphics (400)
+5. Speech Understanding (700)
+11
+7 Social 1. Social Computing 3-0-0
+Computing 2. Sustainable Computing 3-0-0
+3. ICT for Development 2-0-0
+4. Machine Learning for Epidemiology 3-0-0
+5. Health Informatics 3-0-0
+6. Computational Social Choice 3-0-0
+7. Computational Cognition & Behavior Modelling 3-0-0
+8. Social Networks 3-0-0
+9. Ethics, policy, law and regulations in AI 0-0-2
+10. Crowd-sourcing and human computing 3-0-0
+11. Environmental Informatics 3-0-0
+12. Computational Microeconomics 3-0-0
+12
+11. Specializations Offered by the Department
+Table 6. Specializations and courses
+Name of Specialization Core (8
+S. No. Specialization Elective (12 Credits)
+Specialization Credits)
+Visual Computing
+1. Jointly with EE and AIDE Jointly with EE and AIDE
+(CSE, AIDE, EE)
+Socio-Digital Reality
+2. Jointly with EE and AIDE Jointly with EE and AIDE
+(CS, AIDE, EE)
+Randomized Algorithms, Approximation
+Advanced Data Structures Algorithms, Theory of Computation,
+Advanced (3-0-0), Complexity Theory Distributed Algorithms, Quantum
+3.
+Algorithms (3-0-0), Algorithms for Big Computing (IDRP), Optimization, Graph
+Data (from M.Tech, 2-0-0) Theory and Applications, Parameterized
+Complexity
+Machine Learning for Epidemiology (3-0-
+0), Health Informatics (3-0-0),
+Computational Social Choice (3-0-0),
+Social Computing (3-0-0),
+Computational Cognition & Behavior
+Social and Sustainable Computing (3-
+Modelling (3-0-0), Social Networks (3-0-0),
+4. Sustainable 0-0),
+Ethics, Policy, Law and regulations in
+Computing ICT for Development (2-0-
+AI(0-0-2), Crowd-sourcing and human
+0)
+computing (3-0-0), Environmental
+Informatics (3-0-0), Computational
+Microeconomics (3-0-0), Project (0-0-6)
+Intelligent
+Communication and
+5. Jointly with EE Jointly with EE
+Networking
+(CS, AIDE, EE)
+VLSI Systems
+6. Jointly with EE Jointly with EE
+(EE, CS)
+13
+12. Curriculum of B.Tech. in Computer Science and Engineering (Direct Entry)
+Table 7. Curriculum of B.Tech. (Computer Science and Engineering)
+Cat Course LTP C N G Cat Course LTP C N G
+H C C H C C
+I Semester II Semester
+IE Introduction to 3-0-2 5 - 4 IE Engineering 2-1-0 3 - 3
+Electrical Mechanics
+Engineering
+IE Introduction to 3-0-2 5 - 4 IS Chemistry 3-0-0 3 - 3
+Computer Science
+IE Introduction to 3-0-2 5 - 4 IS Physics 3-0-0 3 - 3
+Bioengineering
+IS Chemistry Lab 0-0-2 2 - 1
+IS Physics Lab 0-0-2 2 - 1
+IS Mathematics I 3-1-0 4 - 4 IS Mathematics II 3-1-0 4 - 4
+IE Engineering 0-0-2 2 - 1 IE Engineering 0-0-2 1 - 1
+Visualization Realization
+NE Engineering 0-0-2 2 1 - NE Engineering Design 0-0-2 2 1 -
+Design I II
+NH Communication 0-0-2 2 1 - NH Communication 0-0-2 2 1 -
+Skill I Skill II
+NH Social Connect and 0-0-1 1 0.5 - NH Social Connect and 0-0-1 1 0.5 -
+responsibilities I responsibilities II
+NH Performing Arts I 0-0-1 1 0.5 - NH Performing Arts 0-0-1 1 0.5 -
+/Sports I II/Sports II
+Total 12-1- 27 3 17 Total 11-2- 24 3 16
+14 12
+III Semester IV Semester
+IS Probability, 3-1-0 4 - 4 IE Materials Science & 1-0-0 1 - 1
+Statistics and Engineering
+Stochastic (Electronic
+Processes materials)
+14
+IE MSE - 2X 1- 2 - 2 IE Thermodynamics 3-1-0 4 - 4
+(i) Energy materials 0-0
+(ii) Computational
+Material Design
+IE Signals and 3-1-0 4 - 4 IE Pattern Recognition 3-0-2 5 - 4
+Systems and Machine
+Learning
+PC Maths for 3-1-0 4 4 PC Software 3-0-2 5 4
+Computing Engineering
+PC Data Structures 3-0-2 5 - 4 PC Human-Machine 0-0-4 4 2
+and Algorithms Interaction
+LS Foundations of 3-0-0 3 - 3 PC Digital Design 2-0-2 4 3
+Quantum
+Information
+Processing
+(Program Linked
+Science Elective)
+NE Intro. To Profession 0-0-2 2 1 IH Humanities I 3-0-0 3 3
+Total 17-3- 24 1 21 Total 15-1- 23 - 21
+4 10
+V Semester VI Semester
+PC Design and 3-1-0 4 4 PC Cyber Security 3-0-2 5 4
+Analysis of
+Algorithms
+PC Computer 3-0-0 3 3 PC Computer Networks 3-0-3 6 4.5
+Architecture
+PC Operating Systems 3-0-2 5 4 PC Digital Systems Lab 0-0-3 3 1.5
+PC Principles of 3-0-0 3 3 PC CS Core Bouquet -1 3-0-0 3 3
+Programming (Algorithms)/ 2
+Languages (Hardware)
+PC Database Systems 3-0-2 5 4
+IH Humanities II 3-0-0 3 - 3 PE Programme/Open 6-0-0 6 6
+Elective
+NH Professional Ethics 0-1-0 1 - NH Professional Ethics 0-0-2 1 -
+I II
+Total 18-2- 23 1 21 Total 15-1- 23 1 19
+4 8
+VII Semester VIII Semester
+15
+PP B. Tech. Project 0-0-6 6 - 3 IH Humanities IV 3-0-0 3 - 3
+PC CS Core Bouquet-1 3-0-0 3 3
+(Algorithms)/2
+(Hardware)
+PE Programme/Open 6-0-0 6 - 6 PE Programme/Open 15-0- 15 - 15
+/ Electives / Electives 0
+OE OE
+IH Humanities III 3-0-0 3 - 3
+IS Environmental 2-0-0 2 - 2
+Science
+Total 14-0- 20 - 17 Total 18-0- 18 - 18
+6 0
+Total of Graded Credits - 15
+0
+Total of Non-Graded Credits 9 -
+Non-Graded Design Credits 6 -
+Grand Total 165
+16
+13. Curriculum of Double B.Tech.: B.Tech. in Computer Science and Engineering and B.Tech. in
+Engineering Science
+Table 8. Programme structure of Double B.Tech.
+Ca Course LTP C N G Ca Course LTP C N GC
+t H C C t H C
+I Semester II Semester
+First two semesters same as Table 8a or 8 b
+33 Graded and 6 non graded credits
+III Semester IV Semester
+ES Probability, 3-1-0 4 - 4 IE Materials Science & 3 × 3 - 3
+Statistics, and Engineering 1-0-0
+Stochastic Processes
+ES Modern Physics 3-0-0 3 - 3 ES Embedded Systems 3-0-2 5 - 4
+and IoT
+IE Thermodynamics 3-1-0 4 - 4 IE Pattern Recognition 3-0-2 5 - 4
+and Machine
+Learning
+ES Data Structures and 3-0-2 5 - 4 ES Design of 3-0-0 3 - 3
+Algorithms Experiments
+IE Signals and Systems 3-1-0 4 - 4 ES Control Systems 3-0-2 5 - 4
+NE Intro. To Profession 0-0-2 2 1 IH Humanities I 3-0-0 3 - 3
+Total 15-3-4 22 1 19 Total 18-0-6 24 - 21
+V Semester VI Semester
+PC Design and 3-1-0 4 4 PC Cyber Security 3-0-2 5 4
+Analysis of
+Algorithms
+PC Principles of 3-0-0 3 3 PC Computer Networks 3-0-3 6 4.5
+Programming
+Languages
+PC Operating Systems 3-0-2 5 4 PC Software 3-0-2 5 4
+Engineering
+PC Database Systems 3-0-2 5 4 PC Human-Machine 0-0-4 4 2
+Interaction
+17
+PC Maths for 3-1-0 4 4 PC Digital Design 2-0-2 4 3
+Computing
+PC CS Core Bouquet - 1 3-0-0 3 3
+(Algorithms)/ 2
+(Hardware)
+IH Humanities II 3-0-0 3 - 3
+N Professional Ethics I 0-1-0 1 - N Professional Ethics II 0-1-0 1 -
+H H
+Total 18-3-4 24 1 22 Total 15-1- 29 1 20.
+14 5
+VII Semester VIII Semester
+PP B. Tech. Project 0-0-6 6 - 3 PE Programme/Enginee 17-0-0 17 - 17
+/ ring Science
+ES Electives
+PC CS Core Bouquet - 3-0-0 3 3 IH Humanities III 3-0-0 3 - 3
+1 (Algorithms)/ 2
+(Hardware)
+PE Programme/ 12-0-0 12 - 12 PC Digital Systems Lab 0-0-3 3 1.5
+/ Engineering Science
+OE Electives
+PC Computer 3-0-0 3 3
+Architecture
+IS Environmental 2-0-0 2 - 2
+Science
+Total 20-0-6 26 - 23 Total 20-0-0 20 - 21.
+5
+Total Graded Credits - 160
+Total of Non-Graded Credits 9 -
+Non-Graded Design Credits 6 -
+Grand Total 175
+Note: ES are proposed Engineering Science compulsory courses
+18

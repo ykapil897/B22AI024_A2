@@ -1,0 +1,27 @@
+Dataset Statistics
+-------------------
+Total documents: 3
+Total tokens: 16845
+Vocabulary size: 2437
+
+Top 20 most frequent words:
+the : 1205
+and : 574
+for : 410
+student : 229
+tech : 187
+will : 172
+course : 171
+semester : 146
+with : 127
+engineering : 113
+students : 112
+degree : 111
+program : 106
+academic : 106
+credits : 100
+science : 99
+data : 98
+courses : 97
+systems : 82
+requirements : 82

@@ -1,0 +1,162 @@
+Word Analogy Experiments
+========================
+
+===== GENSIM MODEL: skipgram_dim200_win5_neg5.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : platform
+
+research : laboratory :: teaching : involvement
+
+btech : undergraduate :: phd : programs
+
+===== GENSIM MODEL: cbow_dim200_win5_neg5.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : architecture
+
+research : laboratory :: teaching : faculty
+
+btech : undergraduate :: phd : minimum
+
+===== GENSIM MODEL: skipgram_dim100_win5_neg10.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : fractal
+
+research : laboratory :: teaching : involvement
+
+btech : undergraduate :: phd : programs
+
+===== GENSIM MODEL: cbow_dim100_win10_neg5.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : develop
+
+research : laboratory :: teaching : number
+
+btech : undergraduate :: phd : requirements
+
+===== GENSIM MODEL: skipgram_dim100_win10_neg5.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : head
+
+research : laboratory :: teaching : refers
+
+btech : undergraduate :: phd : criteria
+
+===== GENSIM MODEL: cbow_dim100_win5_neg10.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : and
+
+research : laboratory :: teaching : order
+
+btech : undergraduate :: phd : section
+
+===== GENSIM MODEL: cbow_dim100_win5_neg5.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : develop
+
+research : laboratory :: teaching : order
+
+btech : undergraduate :: phd : within
+
+===== GENSIM MODEL: skipgram_dim100_win5_neg5.model =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : specializations
+
+research : laboratory :: teaching : refers
+
+btech : undergraduate :: phd : requirements
+
+===== SCRATCH MODEL: cbow_dim100_win5_neg10.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : laboratory
+
+btech : undergraduate :: phd : phd
+
+===== SCRATCH MODEL: cbow_dim100_win5_neg5.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : teaching
+
+btech : undergraduate :: phd : phd
+
+===== SCRATCH MODEL: skipgram_dim100_win5_neg10.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : teaching
+
+btech : undergraduate :: phd : undergraduate
+
+===== SCRATCH MODEL: skipgram_dim200_win5_neg5.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : teaching
+
+btech : undergraduate :: phd : undergraduate
+
+===== SCRATCH MODEL: skipgram_dim100_win10_neg5.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : teaching
+
+btech : undergraduate :: phd : phd
+
+===== SCRATCH MODEL: skipgram_dim100_win5_neg5.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : teaching
+
+btech : undergraduate :: phd : phd
+
+===== SCRATCH MODEL: cbow_dim100_win10_neg5.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : laboratory
+
+btech : undergraduate :: phd : walk
+
+===== SCRATCH MODEL: cbow_dim200_win5_neg5.npy =====
+
+ug : btech :: pg : N/A
+
+student : professor :: phd : phd
+
+research : laboratory :: teaching : teaching
+
+btech : undergraduate :: phd : phd

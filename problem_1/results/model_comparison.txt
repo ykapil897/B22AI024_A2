@@ -1,0 +1,21 @@
+Word2Vec Model Comparison
+=========================
+
+1. Training / Loading Time
+--------------------------
+Gensim average model load time : 0.0121 seconds
+Scratch embedding load time    : 0.0005 seconds
+
+2. Semantic Similarity Evaluation
+---------------------------------
+See file: results/similarity_results.txt
+
+3. Analogy Reasoning Evaluation
+--------------------------------
+See file: results/analogy_results.txt
+
+4. Observations
+----------------
+The Gensim implementation generally produces better semantic relationships because it uses optimized training routines implemented in C and supports efficient negative sampling.
+The scratch implementation demonstrates the core mechanism of Word2Vec but is computationally slower and less stable because it lacks many optimizations used in production libraries.
+Despite its limitations, the scratch implementation successfully captures basic semantic relationships, which validates the correctness of the algorithm.

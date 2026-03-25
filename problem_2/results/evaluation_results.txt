@@ -1,0 +1,20 @@
+MODEL COMPARISON
+=================
+
+Vanilla RNN
+-----------
+Total Generated : 1000
+Novelty Rate    : 0.2950
+Diversity       : 0.7190
+
+BLSTM
+-----
+Total Generated : 994
+Novelty Rate    : 1.0000
+Diversity       : 0.0785
+
+Attention RNN
+-------------
+Total Generated : 998
+Novelty Rate    : 0.3427
+Diversity       : 0.6774
